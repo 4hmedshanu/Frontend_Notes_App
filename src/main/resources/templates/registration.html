@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register - Online Banking System</title>
+
+  <link rel="stylesheet" href="/cssfiles/registration.css">
+
+</head>
+<body>
+  <div class="register-container">
+    <div class="form-box">
+      <h2><span>📝</span> Register</h2>
+      <p class="subtitle">Fill in the fields below to register for an account</p>
+
+      <form action="register_data"  onsubmit="alert(' Registration successful! Redirecting to login page...  !')">
+      
+        <div class="row">
+          <input type="text" placeholder="Enter First Name.." name="name"  required />
+          <input type="text" placeholder="Enter Last Name.." name="user_lestname" required />
+        </div>
+        <div class="row">
+        <input type="email" placeholder="Enter Email.." name="email" required />
+        </div>
+        
+        
+        <div class="row">
+          <input type="password" placeholder="Enter Password.." name="password" required />
+          <input type="password" placeholder="Confirm Password.."  />
+        </div>
+        
+        
+        <div class="row">
+	        	  <select name="role" id="role" required>
+					   <option value="User">User</option>
+					    <option value="admin">Admin</option>
+					  </select>
+        </div>
+        
+        <button type="submit" class="btn register-btn" >Register</button>
+
+        <p class="account-msg">Already have an account? <a href="login">Sign In</a></p>
+        <p class="back-link">🔙 <a href="/">Back</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login -  Notes Management System</title>
+ 
+   <link rel="stylesheet" href="/cssfiles/logincss.css" />
+<!--   <link rel="stylesheet" href="login-style.css" /> -->
+</head>
+<body>
+  <div class="login-container">
+    <div class="form-box">
+      <h2><span>🔐</span> Login</h2>
+      <p class="subtitle">Enter your credentials to access your account</p>
+
+      <form action="loginuserdata" method="post">
+        <input type="email" placeholder="Enter Email.." name="username" required />
+        <input type="password" placeholder="Enter Password.." name="password"  required />
+
+        <button type="submit" class="btn login-btn">Login</button>
+
+        <p class="account-msg">Don't have an account? <a href="register">Register Now</a></p>
+        <p class="back-link">🔙 <a href="">Back</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+
+
+</html>

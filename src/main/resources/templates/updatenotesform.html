@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Note -  Notes Management System</title>
+ 
+   <link rel="stylesheet" href="/cssfiles/logincss.css" />
+<!--   <link rel="stylesheet" href="login-style.css" /> -->
+</head>
+<body>
+  <div class="login-container">
+    <div class="form-box">
+      <h2><span>✏️</span>+Update Note</h2>
+      <p class="subtitle">Welcome back! Update your notes below.</p>
+
+      <form action="/user/updatenotesdata" >
+        <input type="text" th:value="${no.title}" placeholder="Enter Title.." name="title" required />
+         <textarea placeholder="Take a note..."  name="content" required cols="40" rows="5"  th:text="${no.content}">></textarea>
+      
+        <input type="number" hidden="" name="idd"  th:value="${no.id}">
+        <button type="submit" class="btn login-btn"> + Update New</button>
+
+  
+        <p class="back-link">🔙 <a href="user/note">Back</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+
+
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8" />
+	<title>Document</title>
+	<link rel="stylesheet" type="text/css" href="/cssfiles/notescss.css">
+</head>
+<body>
+
+<!-- Navbar -->
+  <header>
+    <h1>My Notes App</h1>
+     <div class="actions">
+     <button class="btn"><a href="addnewnotes">+ Add New</a></button>
+     <button class="btn"><a href="/logout">Logout</a></button>
+     </div>
+  </header>
+  
+
+  <!-- Notes/Q&A Cards -->
+  <div class="container" >
+    <div class="card" th:each="c : ${notedata}">
+      <div class="card-header" th:text="${c.title}">What is Lorem Ipsum?</div>
+      <div class="card-content" th:text="${c.content}">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+        Lorem Ipsum has been the industry's standard dummy text since the 1500s.
+      </div>
+      <div class="card-footer">
+        <button class="delete-btn"><a th:href="@{notedelete/{id}(id=${c.id})}">Delete</a></button>
+         <button class="delete-btn"><a th:href="@{noteupdate/{id}(id=${c.id})}">Update</a></button>
+      </div>
+    </div>
+
+   </div>
+
+	
+	
+	
+</body>
+</html>
